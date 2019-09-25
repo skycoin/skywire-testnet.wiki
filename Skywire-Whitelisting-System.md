@@ -50,7 +50,7 @@ Please check out the [Functional Overview](#functional-overview) section for a b
 One last reminder for everyone to join the [Skywire PSA channel on telegram](https://t.me/SkywirePSA) if you're not already a member.
 <div align="center">
 <em>
-If you're unable to login please contact support at <a href="https://store.skycoin.net/pages/support">store.skycoin.net/pages/support</a>.<br>
+If you're unable to login please contact support at <a href="https://store.skycoin.com/pages/support">store.skycoin.com/pages/support</a>.<br>
 Bug reports have to be submitted to support directly or in the <a href="https://t.me/skywire">Skywire Telegram channel</a>.
 </em>
 </div>
@@ -105,7 +105,7 @@ Please refer to the [Skywire authentication system user guide](https://github.co
 <div>
 We imported all existing data records into the Skywire whitelisting system. You just have to assign your personal password and verify your account. <br>Detailed instructions were sent to your email address after the launch but they can be requested from support in case you lost them: 
 <ul>
-<li><a href="https://store.skycoin.net/pages/support">store.skycoin.net/pages/support</a></li>
+<li><a href="https://store.skycoin.com/pages/support">store.skycoin.com/pages/support</a></li>
 </ul>
 </em>
 </div>
