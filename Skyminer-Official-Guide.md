@@ -27,7 +27,7 @@ Building, operating and maintaining a Skyminer will demand a certain amount of y
 
 The support team can be contacted by:
 * Joining the _exclusive official miner channel_. Details of this can be found in your Skyminer welcome email.
-* Using the [support form](https://store.skycoin.net/pages/support)
+* Using the [support form](https://store.skycoin.com/pages/support)
 
 <br>
 <div align="center">
@@ -41,6 +41,7 @@ It's highlighted in bold and begins with <em>Contact support</em></b>
 We also encourage you to join our great community on Telegram:
 * Public [Skycoin channel](https://t.me/Skycoin)
 * Public [Skywire channel](https://t.me/skywire)
+* Public [Skywire Mainnet channel](https://t.me/skywiremainnet)
 * [Skywire PSA channel](https://t.me/SkywirePSA)
 
 **The steps you're about to follow are:**
@@ -58,10 +59,10 @@ You can find flow chart of all steps in the [appendix](#appendix).
 Depending on previous experience your Skyminer can take anywhere from 2-6 hours to assemble.
 <div align="center">
 <p>
-<b><u>Contact support</u> via the <a href"https://store.skycoin.net/pages/support">support form</a> if you need some advice or anything is missing in your package.</b>
+<b><u>Contact support</u> via the <a href"https://store.skycoin.com/pages/support">support form</a> if you need some advice or anything is missing in your package.</b>
 </p>
 </div>
-You can find a comprehensive assembly manual by following <a href="https://downloads.skycoin.net/skywire/Skywire_Miner_Assembly_Manual_2_1.pdf"> this link</a> or at <a href="https://www.skycoin.com/downloads/#skywire">skycoin.com/downloads</a>
+You can find a comprehensive assembly manual by following <a href="https://downloads.skycoin.com/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf"> this link</a> or at <a href="https://www.skycoin.com/downloads/#skywire">skycoin.com/downloads</a>
 
 #### Visual Information
 * Please check out [this guide](https://github.com/skycoin/skywire/wiki/Official-Skyminer---Wiring) if you need pictures of the wiring aspects. 
@@ -128,13 +129,13 @@ Don't forget to request your replacement from the support!</em>
 </div>
 <br>
 
-Once you pasted all of your public keys press 'Submit' and your public keys are stored. Refresh the page to double check your information is correct.
+Once you pasted all of your public keys press 'Submit' and your public keys are stored. Refresh the page to double-check your information is correct.
 
 
 <br>
 <div align="center">
 <p>
-<b>Contact support via the <a href="https://store.skycoin.net/pages/support">support form if you need replacements or help to perform any of the steps!</a> </b>
+<b>Contact support via the <a href="https://store.skycoin.com/pages/support">support form if you need replacements or help to perform any of the steps!</a> </b>
 </p>
 </div>
 
@@ -160,7 +161,7 @@ If you have received DOA orange pi prime boards, because they can't be accessed 
 * reboot the board(s) in question
 
 <div align="center">
-<b>Don't operate on live equipment. Always make sure the devices are turned off before you touch them. Follow the safety precautions from the <a href="https://downloads.skycoin.net/skywire/Skywire_Miner_Assembly_Manual_2_1.pdf">assembly guide</a></b>
+<b>Don't operate on live equipment. Always make sure the devices are turned off before you touch them. Follow the safety precautions from the <a href="https://downloads.skycoin.com/skywire/Skywire_Miner_Assembly_Manual_2_2.pdf">assembly guide</a></b>
 </div>
 
 If that doesn't help, try:
@@ -177,12 +178,12 @@ If that doesn't help, try:
 
 <div align="center">
 <p>
-<b>Contact support via the <a href="https://store.skycoin.net/pages/support">support form to request replacements of your faulty components!</a></b>
+<b>Contact support via the <a href="https://store.skycoin.com/pages/support">support form to request replacements of your faulty components!</a></b>
 </p>
 </div>
 
 ### Networking Issues
-In case you are experiencing any networking issues that cannot be resolved, please check out this section of the [networking guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#troubleshooting). If your issue is not covered there or you need additional help, please contact support via the [support form](https://store.skycoin.net/pages/support) or, preferably, on Telegram in the dedicated official Skyminer chat.
+In case you are experiencing any networking issues that cannot be resolved, please check out this section of the [networking guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#troubleshooting). If your issue is not covered there or you need additional help, please contact support via the [support form](https://store.skycoin.com/pages/support) or, preferably, on Telegram in the dedicated official Skyminer chat.
 
 ***
 
