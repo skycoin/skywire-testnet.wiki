@@ -98,7 +98,7 @@ Turn on the switch of the Skywire Manager node and wait until its LAN status LED
 After that, turn on the switches of other nodes one by one with a recommended interval of 15 seconds between booting any two nodes.
 When all the 8 LAN LEDs on Skyminer router are lighted up, all the nodes have booted up successfully. 
 
-Now you can unplug the Ethernet cable of a non-manager node (orange pi prime with images of node1-7) and connect your computer/laptop to the vacant port in order to manage your nodes in the browser.
+Now you can unplug the Ethernet cable of a non-manager node (orange pi prime with images of node 1-7) and connect your computer/laptop to the vacant port in order to manage your nodes in the browser.
 
 #### Next steps:
 * Verification that your nodes are online using [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide).
