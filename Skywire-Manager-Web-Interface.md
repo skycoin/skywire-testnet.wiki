@@ -41,9 +41,9 @@ If you click on the 64-character key of the node, it should look like the follow
 
 You should verify for all nodes that they are connected to the correct discovery server. By clicking on settings you should look at this screen with a green checkmark next to it.
 
-![green_hook](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/networking_guide_pictures/discovery_green_hook.jpg)
+![green_hook_new](https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/discovery_green_hook_new.png)
 
-Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. Check out [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) to get further instructions on how to stay online.
+Additional to that you should look for your keys on the [discovery website](http://testnet.skywire.skycoin.com:8001/) to be sure that your uptime is being counted. Check out [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) to get further instructions on how to stay online.
 
 
 If everything looks good you can label them by their IP addresses using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager). Adding a label to the list can be accomplished by simply clicking on it and entering the label content with your keyboard.
@@ -72,13 +72,13 @@ If you click on the 64-character key of the node, it should look like the follow
 
 ![manager_node_new_UI](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/node_overview.png)
 
-You should verify for all nodes that they are connected to the correct discovery server. By clicking on settings you should look at this screen with the following discovery server address
+You should verify for all nodes that they are connected to the correct discovery server. By clicking on `Discovery` you should look at this screen with the following discovery server address
 ```
-discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68
+testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243
 ```
 
-![discovery_new_UI](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/skywire%20installation%20official%20images/discovery.png)
+![discovery_new_UI_new](https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/node_discovery_newUI_new.png)
 
-Additional to that you should look for your keys on the [discovery website](http://discovery.skycoin.net:8001) to be sure that your uptime is being counted. Check out [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) to get further instructions on how to stay online.
+Additional to that you should look for your keys on the [discovery website](http://testnet.skywire.skycoin.com:8001/) to be sure that your uptime is being counted. Check out [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) to get further instructions on how to stay online.
 
 If everything looks good you can label them by their IP addresses using this [method](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router#how-to-obtain-the-ip-address-of-a-node-from-the-webinterface-of-the-manager). Adding a label to the list can be accomplished by simply clicking on it and entering the label content with your keyboard.
