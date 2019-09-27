@@ -36,7 +36,7 @@ Next, please click on the node in the list which you want to verify if it is con
 ***Please note that 'Seen' & 'Started' do not give indications whether or not your node is connected to the discovery server.***
 
 Now please click on 'Settings' (marked in blue in the picture above) to ensure that you are connected to the correct discovery server:
-![node_discovery.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/node_discovery.png)
+![node_discovery_new.png](https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/node_discovery_new.png)
 
 You need to be connected to ```testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243``` to generate uptime relevant to the testnet rewards.
 
@@ -56,8 +56,8 @@ Next, please click on the node in the list which you want to verify if it is con
 
 ***Please note that 'Seen' & 'Started' do not give indications whether or not your node is connected to the discovery server. The green label does give a valid indication of your online status. The described verifying steps in this guide should still be performed.***
 
-Now please click on 'Settings' (marked in blue in the picture above) to ensure that you are connected to the correct discovery server:
-![node_discovery_new_ui](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/discovery.png)
+Now please click on 'Discovery' (marked in yellow in the picture above) to ensure that you are connected to the correct discovery server:
+![node_discovery_new_ui](https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/node_discovery_newUI_new.png)
 
 You need to be connected to ```testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243``` to generate uptime relevant to the testnet rewards.
 
@@ -67,17 +67,17 @@ These are the steps inside the manager to ensure that the settings on the node i
 
 ## Discovery
 First, you need to copy the public key (marked by the red rectangle) which you want to verify from the manager web-interface:
-![node_copypaste_pkey.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/node_copypaste_pkey.png)
+![node_copypaste_pkey_new.png](https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/node_copypaste_pkey_new.png)
 
 Open another browser tab and visit http://testnet.skywire.skycoin.com:8001/:
-![discovery_folded.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/discovery_folded.png)
+![discovery_folded_new.png](https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/discovery_folded_new.png)
 
 Click on the small 'Show Nodes' (blue rectangle in the picture above) to unfold the list:
-![discovery_unfolded.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/discovery_unfolded.png)
+![discovery_unfolded_new.png](https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/discovery_unfolded_new.png)
 
 Now you can search for your public key via keyword search (`ctrl+f`). Make sure that there are no spaces in front or at the end of your public key!
 
-![discovery_search.png](https://raw.githubusercontent.com/Asgaror/skywire/binary_data_storage/pictures/Verify_connected/discovery_search.png)
+![discovery_search_new.png](https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/discovery_search_new.png)
 
 **IF YOUR PUBLIC KEY IS NOT IN THE LIST IT MEANS IT IS NOT CONNECTED TO THE DISCOVERY SERVER, I.E. IT IS NOT ONLINE!**
 
