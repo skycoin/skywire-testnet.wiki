@@ -72,7 +72,7 @@ __Configuring Skywire VPN in the Virtual Machines__
 2.	If the node does not run at startup, launch the Skywire node using the following command. The manager node is using IP address `192.168.0.101`:
 	
 	`cd $GOPATH/bin`
-	`nohup ./node -connect-manager -manager-address 192.168.0.101:5998 -manager-web 192.168.0.101:8000 -discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001 > /dev/null 2>&1 &`
+	`nohup ./node -connect-manager -manager-address 192.168.0.101:5998 -manager-web 192.168.0.101:8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001 > /dev/null 2>&1 &`
 
 3.	The node should now be launched. Go to the Skywire Manager in a web browser `192.168.0.101:8000` and connect the new node to another node to configure the VPN.
 
