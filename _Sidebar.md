@@ -3,9 +3,11 @@
 * [Skywire Authentication System User Guide](https://github.com/skycoin/skywire/wiki/Skywire-Authentication-System)
 * [Skywire Whitelisting System User Guide](https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System)
 * [Official Skyminer Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Official-Guide)
+* [Testnet Discovery Address Change Instructions](https://github.com/Skycoin/skywire/wiki/Testnet-Discovery-Address-Change-Instructions)
 
 ### [Installation, Setup & Backup](https://github.com/skycoin/skywire/wiki#installation-setup-and-backup)
 * [Skywire Installation Guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide)
+* [Skyflash User Guide](https://github.com/skycoin/skywire/wiki/Skyflash-User-Guide)
 * [Networking guide for the official router](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router)
 * [Official Skyminer - Wiring](https://github.com/skycoin/skywire/wiki/Official-Skyminer---Wiring)
 * [Public Key Backup](https://github.com/skycoin/skywire/wiki/Backup-Public-Keys)
