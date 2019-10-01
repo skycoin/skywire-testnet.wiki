@@ -16,7 +16,9 @@
 
 ***
 ## Testnet
-<div align="center"><b>Everybody participating in the Skywire testnet must comply with the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire testnet rules</a>.</b>
+<div align="center"><b>
+All participants must update to the new discovery server address.<br>Please use the <a href="https://github.com/Skycoin/skywire/wiki/Testnet-Discovery-Address-Change-Instructions">Testnet Discovery Change Instructions</a>.<br><br>
+Everybody participating in the Skywire testnet must comply with the <a href="https://github.com/skycoin/skywire/blob/master/testnet_rules.md"> Skywire testnet rules</a>.</b>
 </div>
 
 #### Installation, Setup and Backup:
