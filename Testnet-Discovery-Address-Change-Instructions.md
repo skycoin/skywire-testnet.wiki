@@ -152,6 +152,12 @@ Please recall that you must perform these steps on every single one of your Skym
 0. Clean any local modified files and reset to default version: ```git checkout master && git reset --hard && git clean -f -d```
 0. Update Skywire to the latest version: ```git pull https://github.com/skycoin/skywire.git```
 0. Compile and install the latest changes in the sources: ```cd cmd && go install ./...```
+# For the manager node
+0. Locate and edit the file 'startmanager.sh', issuing this command will suffice: ```cd ~/ && nano startmanager.sh```
+0. Locate the old discovery address, erase it and paste the new discovery address (refer to the top of this post to identify each one, and see below for an example)
+0. Once you made the change press 'ctrl+x' and then 'y' and hit enter to confirm and save the changes you made
+0. Reboot the node: ```sudo reboot```
+# For the rest of the nodes
 0. Locate and edit the file 'startsecond.sh', issuing this command will suffice: ```cd ~/ && nano startsecond.sh```
 0. Locate the old discovery address, erase it and paste the new discovery address (refer to the top of this post to identify each one, and see below for an example)
 0. Once you made the change press 'ctrl+x' and then 'y' and hit enter to confirm and save the changes you made
@@ -160,6 +166,25 @@ Please recall that you must perform these steps on every single one of your Skym
 If everything goes well you will be kicked from the terminal SSH session. Please continue with the next node and repeat these steps. Once you've performed the steps on all nodes, login to your manager and check if all of your nodes display a green status LED thus being connected and you are done. Manual confirmation of your nodes being online can be achieved by following the steps of the [Online Status Verification User Guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide) and replacing http://discovery.skycoin.net:8001/ with http://testnet.skywire.skycoin.com:8001/#.
 
 #### Example
+
+Your original lines in ```startsecond.sh``` which are relevant to this change look like this ("some_ip_here" refers to your manager ip address: don't change it!)
+
+```
+...
+#Start Primary Node
+cd /home/pi/go//bin
+nohup ./node -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001 > /dev/null 2>&1 & echo $! > node.pid
+  
+```
+
+Modified lines must look like this:
+
+```
+...
+#Start Primary Node
+cd /home/pi/go//bin
+nohup ./node -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001 > /dev/null 2>&1 & echo $! > node.pid
+```
 
 Your original lines in ```startsecond.sh``` which are relevant to this change look like this ("some_ip_here" refers to your manager ip address: don't change it!)
 
