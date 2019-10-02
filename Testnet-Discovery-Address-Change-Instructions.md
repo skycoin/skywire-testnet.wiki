@@ -167,13 +167,13 @@ If everything goes well you will be kicked from the terminal SSH session. Please
 
 #### Example
 
-Your original lines in ```startsecond.sh``` which are relevant to this change look like this ("some_ip_here" refers to your manager ip address: don't change it!)
+Your original lines in ```startmanager.sh``` which are relevant to this change look like this ("some_ip_here" refers to your manager ip address: don't change it!)
 
 ```
 ...
 #Start Primary Node
 cd /home/pi/go//bin
-nohup ./node -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001 > /dev/null 2>&1 & echo $! > node.pid
+nohup ./node -connect-manager -manager-address some_ip_here:5998 -manager-web some_ip_here:8000 -discovery-address discovery-address discovery.skycoin.net:5999-034b1cd4ebad163e457fb805b3ba43779958bba49f2c5e1e8b062482904bacdb68 -address :5000 -web-port :6001 > /dev/null 2>&1 & echo $! > node.pid
   
 ```
 
@@ -183,7 +183,7 @@ Modified lines must look like this:
 ...
 #Start Primary Node
 cd /home/pi/go//bin
-nohup ./node -connect-manager -manager-address :5998 -manager-web :8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001 > /dev/null 2>&1 & echo $! > node.pid
+nohup ./node -connect-manager -manager-address some_ip_here:5998 -manager-web some_ip_here:8000 -discovery-address testnet.skywire.skycoin.com:5999-028ec969bdeb92a1991bb19c948645ac8150468a6919113061899051409de3f243 -address :5000 -web-port :6001 > /dev/null 2>&1 & echo $! > node.pid
 ```
 
 Your original lines in ```startsecond.sh``` which are relevant to this change look like this ("some_ip_here" refers to your manager ip address: don't change it!)
