@@ -71,6 +71,8 @@ The IP settings you should use as official Skyminer owners are the default setti
 
 ***
 
+After flashing please make sure that Skybian is connected to the currently active discovery server. If not please perform [these steps](Plhttps://github.com/Skycoin/skywire/wiki/Testnet-Discovery-Address-Change-Instructions#instructions).
+
 **Once the configuration & flashing of Skybian using Skyflash is done you have two options:**
 * Option 1: connect only the manager and nodes 1-6 to the Skyminer router and use the 8th port for your computer/laptop.
    - By choosing option 1 you won't be able to view all 8 nodes in the manager since one LAN port of the Skyminer router will be used for your computer/laptop to connect to it. You are advised to setup the port-forwarding rules immediately after you're done with this guide.
