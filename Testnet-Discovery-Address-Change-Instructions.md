@@ -44,7 +44,7 @@ Please note that the <strong>preferred update procedure for official miner owner
 </div>
 <br>
 
-<u>These following steps are only to be performed if your recently flashed Skybian image does <strong>do not</strong></u> automatically connect to the new testnet discovery server. Unfortunately, there was another version upgrade of Skybian just around the time these instructions were published.
+<u>These following steps</u> are only to be performed if your recently flashed Skybian image <strong>does not</strong> automatically connect to the new testnet discovery server. Unfortunately, there was another version upgrade of Skybian just around the time these instructions were published.
 
 The following are the 'requirements':
 - You must have performed the one-time-upgrade at one point (see [this article](https://github.com/skycoin/skywire/#upgrade-the-presetted-system-images) for details) if you are using the images prior to Skybian. Note that for this to work you must update the OS from Debian 8 to Debian 9. The ['next steps' section of our installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#next-steps) includes the necessary links to accomplish just that.
