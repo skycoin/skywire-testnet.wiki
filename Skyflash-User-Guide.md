@@ -32,7 +32,7 @@ The following article guides you through the process of using Skyflash to instal
 
 Skyflash is a standalone app (often called a "portable app"). To install it, you simply download the app and run it. The latest version can be found under [releases](https://github.com/skycoin/skyflash/releases). Make sure to download the correct version for your operating system!
 
-Updating is as simply as deleting the old downloaded release and getting the new one from the [release page](https://github.com/skycoin/skyflash/releases).
+Updating is as simple as deleting the old downloaded release and getting the new one from the [release page](https://github.com/skycoin/skyflash/releases).
 <div align="center">
 </div>
 
@@ -114,7 +114,7 @@ The following are the paths of the `Skyflash` folder dependent on your OS:
 
 Please take the time to navigate & search for this folder. Inside, you will find at least the following:
 
-- A `Downloads` folder: this is where the downloaded Skybian base image will be stored when using the inbuilt download option as well as the extracted Skybina image and its checksums.
+- A `Downloads` folder: this is where the downloaded Skybian base image will be stored when using the inbuilt download option as well as the extracted Skybian image and its checksums.
 - A file called `skyflash.log`: this is the log of actions with debug info in case of troubles or if you'd like to report a bug.
 - A file called `skyflash.conf`: this file stores the configuration state of the software between executions.
 - This folder will also be the default place for your custom Skybian images _(you can change this later)_; Do not forget this path.
@@ -169,7 +169,7 @@ Selecting a manual storage path is useful in case you want to built multiple dif
 
 After the storage path has been selected, just click the `Build Images` button and go for a soft drink/beer/coffee as the building procedure may take a couple minutes.
 
-The process of building the images is a I/O intensive task and depending on your computer it may take from 3 up to more than 5 minutes to generate the eight (8) images. In this period your PC may appear irresponsible at times, be patient and wait until the building process is finished.
+The process of building the images is a I/O intensive task and depending on your computer it may take from 3 up to more than 5 minutes to generate the eight (8) images. In this period your PC may appear unresponsive at times, be patient and wait until the building process is finished.
 
 During the image generation you can follow the process:
 
