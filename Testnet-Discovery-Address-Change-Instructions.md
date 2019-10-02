@@ -44,10 +44,10 @@ Please note that the <strong>preferred update procedure for official miner owner
 </div>
 <br>
 
-<u>These following steps are only to be performed if you <strong>do not want to use Skybian</strong></u> and like to update your current images o n your Skyminer (8 nodes in total) manually. 
+<u>These following steps are only to be performed if your recently flashed Skybian image does <strong>do not</strong></u> automatically connect to the new testnet discovery server. Unfortunately, there was another version upgrade of Skybian just around the time these instructions were published.
 
 The following are the 'requirements':
-- You must have performed the one-time-upgrade at one point (see [this article](https://github.com/skycoin/skywire/#upgrade-the-presetted-system-images) for details). Note that for this to work you must update the OS from Debian 8 to Debian 9. The ['next steps' section of our installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#next-steps) includes the necessary links to accomplish just that.
+- You must have performed the one-time-upgrade at one point (see [this article](https://github.com/skycoin/skywire/#upgrade-the-presetted-system-images) for details) if you are using the images prior to Skybian. Note that for this to work you must update the OS from Debian 8 to Debian 9. The ['next steps' section of our installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#next-steps) includes the necessary links to accomplish just that.
 - You need a SSH client like [Putty](https://www.putty.org/) if you're on Windows to connect to the nodes (Linux/OSX users may just use the regular terminal/console)
 - You need to know the `root` credentials of each node 
   - the default `root` password depends on the prepared image you are using:
