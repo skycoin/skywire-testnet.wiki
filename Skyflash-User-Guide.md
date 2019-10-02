@@ -204,6 +204,8 @@ After this you can click the `Start flashing` button to start the flashing proce
 </div>
 <br>
 
+You may use third party flashing software like [balenaEtcher](https://www.balena.io/etcher/) in case you encounter issues when using Skyflash.
+
 Once the flashing is done, a popup dialog will inform you that can now remove the micro SD card from the computer and insert the next one to continue with the flashing procedure. 
 
 Please wait a few moments for the newly inserted card to be detected, then select the next image from the drop down menu and hit the `Start flashing` button once again; repeat these steps until you flashes all of the built images.
