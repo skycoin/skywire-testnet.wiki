@@ -145,19 +145,19 @@ Please recall that you must perform these steps on every single one of your Skym
 - You need a SSH client like [Putty](https://www.putty.org/) on Windows to connect to the nodes (Linux/OSX users may just use the regular terminal/console)
 - You need to know the user `pi` credentials to login to each node
 
-#### Instructions
-
+ Instructions
+####
 0. Access a node (try the manager node first) as user `pi` via the network: ```ssh pi@your-node-ip``` and enter the password
 0. Change to the Skywire folder: ```cd /home/pi/go/src/github.com/skycoin/skywire```
 0. Clean any local modified files and reset to default version: ```git checkout master && git reset --hard && git clean -f -d```
 0. Update Skywire to the latest version: ```git pull https://github.com/skycoin/skywire.git```
 0. Compile and install the latest changes in the sources: ```cd cmd && go install ./...```
-# For the manager node
+##### For the manager node
 0. Locate and edit the file 'startmanager.sh', issuing this command will suffice: ```cd ~/ && nano startmanager.sh```
 0. Locate the old discovery address, erase it and paste the new discovery address (refer to the top of this post to identify each one, and see below for an example)
 0. Once you made the change press 'ctrl+x' and then 'y' and hit enter to confirm and save the changes you made
 0. Reboot the node: ```sudo reboot```
-# For the rest of the nodes
+##### For the rest of the nodes
 0. Locate and edit the file 'startsecond.sh', issuing this command will suffice: ```cd ~/ && nano startsecond.sh```
 0. Locate the old discovery address, erase it and paste the new discovery address (refer to the top of this post to identify each one, and see below for an example)
 0. Once you made the change press 'ctrl+x' and then 'y' and hit enter to confirm and save the changes you made
