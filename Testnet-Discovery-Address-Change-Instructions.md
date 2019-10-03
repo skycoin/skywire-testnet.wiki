@@ -44,15 +44,16 @@ Please note that the <strong>preferred update procedure for official miner owner
 </div>
 <br>
 
-<u>These following steps</u> are only to be performed if your recently flashed Skybian image <strong>does not</strong> automatically connect to the new testnet discovery server. Unfortunately, there was another version upgrade of Skybian just around the time these instructions were published.
+**Important:** <u>The following steps</u> are only to be performed if your recently flashed Skybian image is of version 0.0.4 (v.0.0.4) and it <strong>does not</strong> automatically connect to the new testnet discovery server. People that downloaded Skybian version 0.0.5 (v.0.0.5) are not affected and do not have to perform the following steps.</u>
 
 The following are the 'requirements':
-- You must have performed the one-time-upgrade at one point (see [this article](https://github.com/skycoin/skywire/#upgrade-the-presetted-system-images) for details) if you are using the images prior to Skybian. Note that for this to work you must update the OS from Debian 8 to Debian 9. The ['next steps' section of our installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#next-steps) includes the necessary links to accomplish just that.
+- Users that are still using the old prepared images that were used prior to the release of Skybian must have performed the one-time-upgrade at one point (see [this article](https://github.com/skycoin/skywire/#upgrade-the-presetted-system-images) for details). Note that for this to work you must update the OS from Debian 8 to Debian 9. The ['next steps' section of our installation guide](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-installation-guide#next-steps) includes the necessary links to accomplish just that.
 - You need a SSH client like [Putty](https://www.putty.org/) if you're on Windows to connect to the nodes (Linux/OSX users may just use the regular terminal/console)
 - You need to know the `root` credentials of each node 
   - the default `root` password depends on the prepared image you are using:
     - official images *without* the one-time-upgrade -> `samos` (**You must perform the upgrade!**)
     - official images *with* the one-time-upgrade -> `skywire`
+    - Skybian image v.0.0.4 -> `skybian`
 - Each Skyminer node must have a working internet connection
 
 ### Instructions
