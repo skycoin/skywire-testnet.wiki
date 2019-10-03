@@ -240,3 +240,18 @@ Please click on 'More info'. This will enable you to execute the file anyways:
      alt="windows_issue_defender_1"/>
 </div>
 <br>
+
+### Skyflash is not flashing
+Skyflash might not flash the SD card outputing an error like the one from the picture below:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/WinSkyflashError.jpg" alt"windows_falshing_issue" />
+</div>
+<br>
+
+To fix this issue use [Rufus](https://github.com/pbatard/rufus/releases/download/v3.8/rufus-3.8.exe) to flash the created images:
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/asxtree/skywire/patch-1/binary_data_storage/pictures/Verify_connected/rufus1.png" alt"windows_falshing_issue" />
+</div>
+<br>
