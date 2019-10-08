@@ -252,6 +252,6 @@ Skyflash might not flash the SD card outputing an error like the one from the pi
 To fix this issue use [Rufus](https://github.com/pbatard/rufus/releases/download/v3.8/rufus-3.8.exe) to flash the created images:
 
 <div align="center">
-<img src="" alt"windows_falshing_issue" />
+<img src="https://raw.githubusercontent.com/asxtree/skywire/1e1f744d43c10c92ec8540e11f5888ecb683f0c4/binary_data_storage/pictures/Verify_connected/rufus1.png" alt"windows_falshing_issue" />
 </div>
 <br>
