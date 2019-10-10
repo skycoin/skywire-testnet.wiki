@@ -18,7 +18,7 @@
 - [Windows 10 Issues](#windows-10-issues)
 
 ## Introduction
-Skyflash is a custom flashing & configuration software that prepares the Skybian base image for usage. It enables you to built the images using any IP addresses you prefer or need and flash the built images on your micro sd cards afterwards!
+Skyflash is a custom flashing & configuration software that prepares the Skybian base image for usage. It enables you to build the images using any IP addresses you prefer or need and flash the built images on your micro sd cards afterwards!
 
 Flashing an image to a  micro SD Card is a privileged operation and Skyflash has built a mechanism to acquire those privileges at some point.
 
