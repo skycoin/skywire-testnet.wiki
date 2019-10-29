@@ -36,8 +36,11 @@ Updating is as simple as deleting the old downloaded release and getting the new
 <div align="center">
 </div>
 
-#### Linux & Mac Users 
+#### Linux Users
 Please extract the downloaded file and then mark it as executable by right-clicking on it, selecting the 'properties' menu and switching to the 'Permissions' tab. Then checkmark 'Allow executing file as program'. Once that is done you will be able to start Skyflash by simply clicking on it.
+
+#### Mac Users
+Extract the downloaded file, double-click it, close the warning window. Go to the System Preferences -> Security & Privacy -> General tab -> Click on 'Open anyway' button next to the skyflash warning message.
 
 #### Windows Users
 You do not have to mark the downloaded file as executable. Simply execute the `.exe` by clicking on it and Skyflash will start. Please go to the [Windows 10 Issues](#windows-10-issues) section in case Windows Defender blocks the execution.
