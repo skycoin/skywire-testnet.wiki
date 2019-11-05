@@ -13,8 +13,8 @@
     - [Installation From Source](#installation-from-source)
 * [Troubleshooting](#troubleshooting)
    - [Changing the IP addresses of the prepared images](#changing-the-ip-addresses-of-the-prepared-images)
-* [Appendix](#appendix) 
-   - [Original Next Steps)(#original-next-steps)
+* [Appendix](#appendix)
+   - [Original Next Steps](#original-next-steps)
 
 ## Introduction
 This guide covers the installation of Skywire from source or by using our prepared images specifically designed for the orange pi prime or other H5 boards.
