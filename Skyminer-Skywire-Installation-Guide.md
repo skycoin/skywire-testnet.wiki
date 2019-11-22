@@ -9,6 +9,7 @@
 * [Introduction](#introduction)
 * [Requirements](#requirements)
 * [Installation](#installation)
+    - [Installation using prepared Skybian images](#installation-using-prepared-skybian-images)
     - [Installation using Skyflash and Skybian](#installation-using-skyflash-and-skybian)
     - [Installation From Source](#installation-from-source)
 * [Troubleshooting](#troubleshooting)
@@ -46,25 +47,59 @@ Depending on the installation setup procedure you'd like to follow, different re
 ***
 
 # Installation 
-This section covers the installation of Skywire. Two options are being presented, one is using the prepared images, the other one guides you through the installation from source. 
+This section covers the installation of Skywire. Three options are being presented:
+- [the first option](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-Installation-Guide/_edit#installation-using-prepared-skybian-images) is using the prepared Skybian images
+- [the second option](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-Installation-Guide/_edit#installation-using-skyflash-and-skybian) is building the Skybian images using Skyflash
+- [the last option](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-Installation-Guide/_edit#installation-from-source) guides you through the installation from source. 
 
 <div align="center"><strong>Do not forget to submit your application once you're done using the <a href="https://whitelist.skycoin.com/">Skywire Whitelisting System</a>.<br> Follow <a href="https://github.com/skycoin/skywire/wiki/Skywire-Whitelisting-System">this guide</a> if you need any help using it.</strong></div><br>
 
 We are very happy to announce that [Skybian](https://github.com/skycoin/skybian) and [Skyflash](https://github.com/skycoin/skyflash) have now been released and are ready for usage. Anybody that was using the previously used prepared images is advised to reflash & use Skybian. 
 
+<div align="center">
+<strong>
+The installation via Skybian is the preferred option to install Skywire on official Skyminers!
+</strong>
+</div>
+<br>
+
 Skybian is our custom OS built upon Armbian and comes with Skywire and its dependencies preinstalled. It can be used on any Orange Pi Prime and is the preferred way to install Skywire on an official Skyminer. Please use the [Installation from Source](#installation-from-source) section if you do not have an Orange Pi Prime!
 
 Skyflash is our custom flashing & configuration software for adjusting the Skybian image to your needs - it will enable you to use any IP ranges you need and flash the built images on your micro sd cards.
 
-You can find the user guide and installation instructions for Skyflash in the [Skyflash User Guide](https://github.com/skycoin/skyflash/blob/master/USER_MANUAL.md). Skyflash manages the download of Skybian, you do not have to manually download it manually!
+You can find the user guide and installation instructions for Skyflash in the [Skyflash User Guide](https://github.com/skycoin/skywire/wiki/Skyflash-User-Guide). Skyflash manages the download of Skybian, you do not have to manually download it manually!
 
-## Installation using Skyflash and Skybian
-**This is the preferred way to install Skywire on official Skyminers.**
-First, you need to head over to the [Skyflash User Guide](https://github.com/skycoin/skyflash/blob/master/USER_MANUAL.md) and follow the steps to flash your micro sd cards with Skybian. 
+## Installation using prepared Skybian images
+We are providing eight (8) prepared Skybian images that are ready to use in the official Skyminer. You can find them [here](https://skybian.skycoin.com/). 
 
 The default Skybian `root` user password is `skybian`.
 
-### Official Skyminer Skyflash Settings
+It is important to note that they come with the default static IP configuration of the official Skyminer, i.e. they operate in the `192.168.0.0/24` subnetwork:
+- manager: 192.168.0.2
+- node 1: 192.168.0.3
+- node 2: 192.168.0.4
+- node 3: 192.168.0.5
+- node 4: 192.168.0.6
+- node 5: 192.168.0.7
+- node 6: 192.168.0.8
+- node 7: 192.168.0.9
+
+*Please contact support on Telegram or via [the support ticket form](https://store.skycoin.com/pages/support) if you are not sure on whether you can use them or not. Anybody that knows that they do need different should use Skyflash for building images that meet the requirements of their custom IP settings. Refer to the following section for details.*
+
+To install Skywire using the prepared Skybian images you only need a flashing software. We advise you to use [balenaEtcher](https://www.balena.io/etcher/) since it's a cross-platform tool and does not confuse the user with too many options. Please download the images, extract them and flash them on your micro SD cards one by one. It is important that you note down which image is running on which micro SD card! This alleviates potential troubleshooting steps tremendously. 
+
+Skywire is preinstalled on the images and they automatically start the Skywire manager (only the manager image) and node processes respectively. 
+
+#### Next steps:
+* Verification that your nodes are online using [this guide](https://github.com/skycoin/skywire/wiki/Online-Status-Verification-User-Guide).
+* Setup the port-forwarding rules by using the [networking guide](https://github.com/skycoin/skywire/wiki/Networking-guide-for-the-official-router). It was written for the official Skyminer but you can use it as guidance since the port-forwarding rules specified are universal to the Skywire software.
+
+***
+
+## Installation using Skyflash and Skybian
+
+*Please note that you can either build the images yourself or [make use of the prepared Skybian images](https://github.com/skycoin/skywire/wiki/Skyminer-Skywire-Installation-Guide/_edit#installation-using-prepared-skybian-images). If you do not change the default network configuration there is no difference!*
+
 The IP settings you should use as official Skyminer owners are the default settings that Skyflash comes with. Here they are for double-checking:
 - Network gateway: `192.168.0.1` 
 - Network DNS: `1.0.0.1, 1.1.1.1`
@@ -73,7 +108,7 @@ The IP settings you should use as official Skyminer owners are the default setti
 
 ***
 
-After flashing please make sure that Skybian is connected to the currently active discovery server. If not please perform [these steps](https://github.com/Skycoin/skywire/wiki/Testnet-Discovery-Address-Change-Instructions#instructions).
+After flashing please make sure that Skybian is connected to the currently active discovery server. If not please perform [these steps](https://github.com/skycoin/skywire/wiki/Testnet-Discovery-Address-Change-Instructions#instructions).
 
 **Once the configuration & flashing of Skybian using Skyflash is done you have two options:**
 * Option 1: connect only the manager and nodes 1-6 to the Skyminer router and use the 8th port for your computer/laptop.
