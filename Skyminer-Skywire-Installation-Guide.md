@@ -155,14 +155,22 @@ Next, install the dependencies:
 sudo apt-get install -y curl git mercurial make binutils gcc bzr bison libgmp3-dev screen gcc build-essential
 ```
 #### Install Golang 
-Download the respective Golang (Go) version matching your CPU, the following commands are for 64-bit ARM architectures:
+Download the respective Golang (Go) version matching your CPU, the following commands are for 64-bit ARM architectures (e.g. orange pi prime, orange pi zero plus etc.):
 ```
 cd ~
-curl -sS https://dl.google.com/go/go1.12.linux-arm64.tar.gz > go$1.12.linux-arm64.tar.gz
-tar xvf go1.12.linux-arm64.tar.gz
-rm go1.12.linux-arm64.tar.gz
+curl -sS https://dl.google.com/go/go1.13.6.linux-arm64.tar.gz > go$1.13.6.linux-arm64.tar.gz
+tar xvf go1.13.6.linux-arm64.tar.gz
+rm go1.13.6.linux-arm64.tar.gz
 ```
-then install Go, create symbolic links and create Go directories:
+Dependent on the boards (e.g. orange pi zero etc.) you're using you might have to use the following Golang version:
+```
+cd ~
+curl -sS https://dl.google.com/go/go1.13.6.linux-armv6l.tar.gz > go$1.13.6.linux-armv6l.tar.gz
+tar xvf go1.13.6.linux-armv6l.tar.gz
+rm go1.13.6.linux-armv6l.tar.gz
+```
+
+Next, you have to install Go, create symbolic links and create Go directories:
 ```
 sudo mv go /usr/local/go
 sudo ln -s /usr/local/go/bin/go /usr/local/bin/go
